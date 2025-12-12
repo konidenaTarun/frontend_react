@@ -1,0 +1,51 @@
+body {
+ width: 100%;
+ align-items: center;
+  text-align: center;
+  background-color:antiquewhite;
+}
+.head{
+  width:50svw;
+  height: 100px;
+  display: flex;
+  margin-bottom: 100px;
+  align-items: center;
+  justify-content:center;
+  background-color: aqua;
+}
+.matter{
+  margin-top: 20px;
+  font-size: 20px;
+  color: blue;
+} 
+#root {
+  margin: 0 auto;
+  color: black;
+}
+form{
+  width: 300px;
+  
+  border: 2px solid black;
+  border-radius: 5px;
+
+}
+label{
+  font-size: 20px;
+  color: red;
+  margin-right:10px;
+  padding: 0 10px;
+}
+input{
+  font-size: 20px;
+  margin: 5px;
+  color:black;
+  background-color: azure;
+}
+
+
+
+
+
+
+
+
